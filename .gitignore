@@ -1,0 +1,26 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# demo videos (not part of the repo)
+demo/
+
+# life-inbox (Next.js app)
+life-inbox/node_modules/
+life-inbox/.next/
+life-inbox/out/
+life-inbox/build/
+life-inbox/.env
+life-inbox/.env.*
+life-inbox/.vercel
+life-inbox/.langgraph_api/
+life-inbox/.eve/
+life-inbox/.data/
+life-inbox/*.tsbuildinfo
+life-inbox/next-env.d.ts
+life-inbox/npm-debug.log*
+life-inbox/yarn-debug.log*
+life-inbox/yarn-error.log*
+life-inbox/.pnpm-debug.log*
+life-inbox/coverage/
